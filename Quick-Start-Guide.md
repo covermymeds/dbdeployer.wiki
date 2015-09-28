@@ -12,7 +12,7 @@ Additionally, there are a few bugs that we have found with the sqlcmd program ru
 
 ### Postgresql
 
-For postgres we use the psql client program to manage deployments. 
+If you are using DBdeployer to manage Postgres, we use the psql client program.
 
 # Software Installation
 
