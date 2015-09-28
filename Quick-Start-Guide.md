@@ -6,7 +6,7 @@ DBdeployer is written entirely as a bash shell script, therefore Bash is a requi
 
 ### Microsoft Sql Server 
 
-If you are using DBdeployer to manage mssql, it will use sqlcmd to deploy to the sql server. Sqlcmd is a licensed Microsoft product and can not be packaged with DBdeployer. If you are using DBdeployer with cygwin, you can use the sqlcmd program available from Windows. If you are using Linux, you will need to download sqlcmd for linux at http://www.microsoft.com/en-us/download/details.aspx?id=28160
+If you are using DBdeployer to manage mssql, it will use sqlcmd to deploy to the sql server. Sqlcmd is a free, but licensed Microsoft product and can not be packaged with DBdeployer. If you are using DBdeployer with cygwin, you can use the sqlcmd program available from Windows. If you are using Linux, you will need to download sqlcmd for linux at http://www.microsoft.com/en-us/download/details.aspx?id=28160
 
 Additionally, there are a few bugs that we have found with the sqlcmd program running on Linux. Since we do our deployments from Linux, we carefully document these issues and develop workarounds for them.
 
