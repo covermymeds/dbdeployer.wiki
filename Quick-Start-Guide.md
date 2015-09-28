@@ -28,7 +28,7 @@ Once the software is installed, you must create a "deployments" database on the 
 
 # Setting config variables
 
-The global config file is located at `/etc/dbdeployer/config.sh`. It is just a shell script that gets source, so make sure when you set variables that you do not include any spaces between the variable name and the equal sign.
+The global config file is located at `/etc/dbdeployer/config.sh`. It is just a shell script that gets sourced, so make sure when you set variables that you do not include any spaces between the variable name and the equal sign.
 
 You can also set a user specific configuration file by creating `~/.dbdeployer` and setting variables there to override the global.
 
