@@ -38,6 +38,22 @@ The default install sets things up for Postgres. It does this because that's wha
 
 In the default global config there is also a `run_as` user that is set to `postgres`. If you are not using Postgres, or you do not want to be the postgres user when deploying things to Postgres, you can either comment out this line in the global config, or you can type `unset run_as` in your user specific configuration file.
 
+The other variable you will want to consider is deployment_report_argnum. This is currently set for the way that bash works with linux. Basically we are listing out the files with an alpha sort and need to get the column that contains the filename. In linux this is the 8th column. On mac, this is the 1st column. If running on a mac, change this value to 1. In the future we will probably make the script auto-detect the correct column so this variable is not needed. Example outputs below:
+
+```
+# linux
+ls -o1 deployments/schema/
+total 8
+-rw-r--r-- 1 root 3843 Jul 20 17:58 1000_schema.sql
+-rw-r--r-- 1 root 1119 Jul 20 17:58 README
+
+# mac
+ls -o1 deployments/schema/
+1000_schema.sql
+README
+output
+```
+
 # Deploying the deployments tracking database
 
 Once the deployments database is created and you have an appropriate user to connect to it, we can deploy the appropriate schema for your database server type to it with DBdeployer.
