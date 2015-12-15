@@ -5,6 +5,7 @@ We will be adding pages to this soon.  For now, you may want to checkout some of
 # Documentation
 
 [Quick Start Guide](https://github.com/covermymeds/dbdeployer/wiki/Quick-Start-Guide)
+[Overriding Variables](https://github.com/covermymeds/dbdeployer/wiki/Overriding-Variables)
 
 # Man page
 
