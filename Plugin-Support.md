@@ -7,5 +7,6 @@ Functions ultimately unset the prior function and will re-create it. Functions a
 # What a plugin should contain
 
 * A readme.md that explains what your functions do and any variables that you have introduced
+  * A list of functions that are being adjusted and why
 * You should unset the name of the function that you want to 
 * You should create the function to replace the function you just unset.
