@@ -10,6 +10,8 @@ We will be adding pages to this soon.  For now, you may want to checkout some of
 
 [Overriding Variables](https://github.com/covermymeds/dbdeployer/wiki/Overriding-Variables)
 
+[Plugin Support](https://github.com/covermymeds/dbdeployer/wiki/Plugin-Support)
+
 # Man page
 
 ```
