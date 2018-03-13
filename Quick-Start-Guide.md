@@ -94,3 +94,16 @@ dbdeployer -f /full/path/to/file.sql
 # mark a deployment as skipped (this can be useful if you deploy manually for some reason)
 dbdeployer -k -f /full/path/to/file.sql
 ```
+# Running from container
+
+A Dockerfile has been added to this repository to facilitate running from a container. This approach can eliminate the need for installing drivers and other dependencies on your workstation / server. Once the container is built custom configs can be volume-mounted to the container. The entry point of this container is the dbdeployer script itself, so args can be passed directly to the container. 
+
+```
+# build the dbdeployer container 
+docker build . -t dbdeployer
+
+# example run with custom configs mounted in
+docker run --rm -it -e DBNAME=development -v ~/containers/dbdeployer/.dbdeployer:/root/.dbdeployer dbdeployer -c -d devdb -r
+
+```
+Running out of a container is strictly optional, but may be useful for some portability.
